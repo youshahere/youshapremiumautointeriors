@@ -3,9 +3,9 @@ export const site = {
   shortName: "Yousha",
   tagline: "Three Generations of Craftsmanship. Reimagined for Modern Mobility.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yousha.in",
-  phone: "+91 98194 78648",
-  phoneHref: "tel:+919819478648",
-  whatsappNumber: "919819478648",
+  phone: "+91 86552 98341",
+  phoneHref: "tel:+918655298341",
+  whatsappNumber: "918655298341",
   email: "info@yousha.in",
   address: {
     line1: "Ground Floor, G/9, Plot CS-109/2, Parel Sahyadri CHS",
