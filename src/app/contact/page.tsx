@@ -80,8 +80,12 @@ export default function ContactPage() {
               <p className="flex gap-4">
                 <Clock className="mt-1 size-5 shrink-0 text-muted" aria-hidden="true" />
                 <span>
-                  <span className="block text-sm font-semibold uppercase tracking-[0.14em] text-muted">Visiting</span>
-                  <span className="text-lg font-medium">Please call or WhatsApp before you visit so we can be ready for you.</span>
+                  <span className="block text-sm font-semibold uppercase tracking-[0.14em] text-muted">Opening hours</span>
+                  <span className="block text-lg font-medium">{site.hours.label}</span>
+                  <span className="block text-muted">Please call or WhatsApp before you visit so we can be ready for you.</span>
+                  <a href={site.profiles.googleMaps} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block font-medium underline underline-offset-4 hover:text-muted">
+                    See us on Google Maps
+                  </a>
                 </span>
               </p>
             </address>

@@ -8,10 +8,16 @@ export const site = {
   whatsappNumber: "918655298341",
   /** Extra call numbers, shown after the main number (footer, contact, prices). */
   altPhones: [
-    { label: "+91 98194 78648", href: "tel:+919819478648" },
     { label: "+91 98217 88778", href: "tel:+919821788778" },
   ],
   email: "info@yousha.in",
+  /** Opening hours, kept the same as the Google Business Profile. */
+  hours: { label: "Open daily, 10 AM to 10 PM", opens: "10:00", closes: "22:00" },
+  /** Official profiles, used in the business schema (sameAs) and footer links. */
+  profiles: {
+    googleMaps: "https://www.google.com/maps?cid=4224924182672753218",
+    youtube: "https://www.youtube.com/channel/UCMDcsjUpT-YTRQz8CA8MncQ",
+  },
   address: {
     line1: "Ground Floor, G/9, Plot CS-109/2, Parel Sahyadri CHS",
     line2: "Dainik Shivneri Marg, near Phoenix Palladium",

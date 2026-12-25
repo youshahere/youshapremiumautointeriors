@@ -13,7 +13,7 @@ import { cn } from "@/lib/utils";
 function Visual({ item, sizes, label }: { item: GalleryItem; sizes: string; label?: boolean }) {
   if (item.image) {
     const photo = photos[item.image];
-    return <Image src={photo.src} alt={label ? photo.alt : ""} fill sizes={sizes} className="object-cover" />;
+    return <Image src={photo.src} alt={photo.alt} fill sizes={sizes} className="object-cover" />;
   }
   return <SeatPanel pattern={item.pattern} tone={item.tone} label={label ? item.alt : undefined} />;
 }

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { nav, site, whatsappLink } from "@/data/site";
 import { services } from "@/data/services";
 import { Container } from "@/components/Container";
@@ -85,6 +85,18 @@ export function Footer() {
               <Mail className="mt-1 size-4 shrink-0 text-copper" aria-hidden="true" />
               <a href={`mailto:${site.email}`} className="hover:text-copper-light">
                 {site.email}
+              </a>
+            </p>
+            <p className="flex gap-3">
+              <Clock className="mt-1 size-4 shrink-0 text-copper" aria-hidden="true" />
+              <span>{site.hours.label}</span>
+            </p>
+            <p className="flex flex-wrap gap-x-4 gap-y-1 pl-7 text-sm">
+              <a href={site.profiles.googleMaps} target="_blank" rel="noopener noreferrer" className="underline-offset-4 hover:text-copper-light hover:underline">
+                Google Maps &amp; reviews
+              </a>
+              <a href={site.profiles.youtube} target="_blank" rel="noopener noreferrer" className="underline-offset-4 hover:text-copper-light hover:underline">
+                YouTube
               </a>
             </p>
           </address>
