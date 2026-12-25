@@ -1,7 +1,9 @@
 import type { ImageKey } from "@/data/images";
+import type { FAQ } from "@/data/content";
 import {
   Accessibility,
   Armchair,
+  CarFront,
   Crown,
   Hammer,
   Layers,
@@ -31,6 +33,18 @@ export type Service = {
   faqQuestions: string[];
   waMessage: string;
   seo: { title: string; description: string; keyword: string };
+  /** Optional extra content blocks, shown after the main list. */
+  sections?: ServiceSection[];
+  /** Optional page-specific FAQs, added after the shared ones. */
+  extraFaqs?: FAQ[];
+};
+
+export type ServiceSection = {
+  heading: string;
+  paragraphs?: string[];
+  bullets?: { label?: string; text: string }[];
+  table?: { head: string[]; rows: string[][] };
+  note?: string;
 };
 
 export const services: Service[] = [
@@ -73,6 +87,106 @@ export const services: Service[] = [
       description:
         "Custom car upholstery in Mumbai: leather, leatherette and fabric seats, quilted and perforated patterns, door pads, armrests and steering-wheel wraps by a three-generation family workshop.",
       keyword: "Car upholstery Mumbai",
+    },
+  },
+  {
+    slug: "car-seat-covers",
+    image: "leather-interior",
+    navLabel: "Custom Car Seat Covers",
+    icon: CarFront,
+    blurb: "Made-to-fit seat covers in 17 designs and 55 colours, cut to your car's own seats.",
+    eyebrow: "Custom Car Seat Covers",
+    headline: "Car Seat Covers in Mumbai, Made for Your Car",
+    intro: [
+      "Every Yousha seat cover is cut to the pattern of your own car's seats and stitched in our workshop at Worli Naka, Mumbai. No universal covers, no loose fit. Choose a design, a material and your colours, and we measure, make and fit the set for you.",
+      "A universal cover is made to roughly fit thousands of cars, so it bunches at the bolsters and slides when you get in. Our covers are patterned on your car's make, model and year, with proper cut-outs for headrests, seat belts, levers and airbag seams, so the seats look and work as they should.",
+      "Three generations of upholstery work stand behind every set. Our family has been making car seats in Mumbai since the 1950s.",
+    ],
+    itemsHeading: "Custom-fit seat covers, not universal covers",
+    items: [
+      "Cut to your car's own seat pattern",
+      "17 designs, from classic to sport",
+      "55 colours, single or multi-tone",
+      "Three premium leatherette grades",
+      "Bonded foam padding, 8 to 15 mm",
+      "Imported nylon thread, machine stitched",
+      "Cut-outs for headrests, belts and levers",
+      "Openings around side-airbag seams",
+      "Front and rear seats, row by row for 7-seaters",
+      "Measured and fitted at our Worli workshop",
+    ],
+    closing: "Seats that look like they came from the factory.",
+    sections: [
+      {
+        heading: "Choose your design",
+        paragraphs: [
+          "Our seat cover book has 17 designs, from quiet single-colour seats to bold two-tone and sport styles. Every design can be made in any of our materials and colours.",
+        ],
+        bullets: [
+          { label: "Simple and classic (YS-01 to YS-06)", text: "single-colour seats with gathered or pleated panels, or a light touch of contrast piping. Best for a clean, factory-fresh cabin." },
+          { label: "Two-tone (YS-07 to YS-12)", text: "contrast wings, stripes, H-bands and pleated inserts that add depth without looking loud." },
+          { label: "Bold and sport (YS-13 to YS-17)", text: "strong contrast frames, centre channels and sport piping." },
+          { label: "Your own design", text: "share a photo or an idea and we will make it for your car." },
+        ],
+      },
+      {
+        heading: "Choose your material",
+        table: {
+          head: ["Material", "Thickness and finish", "Colours", "Best for"],
+          rows: [
+            ["Napa Soft", "1.1 to 1.2 mm, smooth soft-touch finish", "15", "Sedans and SUVs where you want a factory-leather look"],
+            ["Luxe Grain", "1.1 to 1.2 mm, deep grain, cotton-felt backing", "20", "Mumbai summers and long drives: the felt backing helps keep the seat cooler"],
+            ["Daily Tuff", "0.9 to 1.0 mm, firm tight grain", "20", "Daily drivers, family cars, taxis and fleets that need the most wear resistance"],
+          ],
+        },
+        note: "All three are composite leather (premium leatherette) with a printed grain. Colours on screen are a guide, so see the physical swatches at our workshop before you order.",
+      },
+      {
+        heading: "How ordering works",
+        bullets: [
+          { label: "Design", text: "pick a style code from our book, or bring your own idea." },
+          { label: "Material", text: "choose Napa Soft, Luxe Grain or Daily Tuff." },
+          { label: "Colours", text: "one colour, or two or three for the body, centre and accents." },
+          { label: "Measure and fit", text: "we measure your car, make the set and fit it at our workshop." },
+        ],
+      },
+      {
+        heading: "Seat cover prices in Mumbai",
+        paragraphs: [
+          "The price depends on the car, the design and the material. Send us your car model and a photo of your seats on WhatsApp and we will reply with an exact quote.",
+        ],
+      },
+      {
+        heading: "Cars we make seat covers for",
+        paragraphs: [
+          "Hatchbacks, sedans, SUVs, MUVs and luxury cars, including Maruti Suzuki, Hyundai, Tata, Mahindra, Toyota, Honda, Kia, MG, Skoda, Volkswagen, BMW, Mercedes-Benz and Audi. Seven-seaters and vans are measured row by row.",
+          "If the seat foam has collapsed or the original upholstery is torn, a cover alone will not fix it. See seat repair and restoration, or full car upholstery, where we re-cover the seat itself.",
+        ],
+      },
+      {
+        heading: "Visit our Worli workshop",
+        paragraphs: [
+          "Ground Floor, G/9, Plot CS-109/2, Parel Sahyadri CHS, Dainik Shivneri Marg, near Phoenix Palladium, Worli Naka, Mumbai 400018. Easy to reach from Lower Parel, Prabhadevi, Dadar, Mahalaxmi, Byculla, Bandra and South Mumbai.",
+        ],
+      },
+    ],
+    disclaimer:
+      "Yousha Premium Auto Interiors is an independent workshop. It is not an authorised dealer, service centre or affiliate of any vehicle manufacturer. Brand names are used only to describe the vehicles we make seat covers for.",
+    faqQuestions: [],
+    extraFaqs: [
+      { q: "Are your seat covers custom-made or universal?", a: "Custom-made. Every set is cut to the seat pattern of your car's make, model and year." },
+      { q: "Which seat cover material is best for Mumbai weather?", a: "Luxe Grain has a cotton-felt backing that helps keep the seat cooler on hot days. Daily Tuff is the toughest for heavy daily use." },
+      { q: "Will seat covers affect my side airbags?", a: "Our covers have cut-outs and openings around airbag seams so the cover does not block them. Tell us if your seats have side airbags when you book." },
+      { q: "Can I mix colours?", a: "Yes. Every design can be made in one, two or three colours from our 55 shades." },
+      { q: "How do I clean them?", a: "Wipe weekly with a soft damp cloth and mild soap. Avoid petrol, thinners and strong solvents." },
+      { q: "Do you fit the covers?", a: "Yes. We measure and fit every set at our workshop in Worli." },
+    ],
+    waMessage: "Hi Yousha, I'd like custom seat covers for my car.",
+    seo: {
+      title: "Custom Car Seat Covers in Mumbai, Made to Fit | Yousha",
+      description:
+        "Custom-fit car seat covers made in our Worli, Mumbai workshop. 17 designs, 55 colours, 3 leatherette grades, cut to your car's seats and fitted by us.",
+      keyword: "Car seat covers Mumbai",
     },
   },
   {

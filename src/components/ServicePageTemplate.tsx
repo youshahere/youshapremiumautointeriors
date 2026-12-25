@@ -14,7 +14,7 @@ import { CTASection } from "@/components/CTASection";
 import { ProcessSteps } from "@/components/ProcessSteps";
 
 export function ServicePageTemplate({ service }: { service: Service }) {
-  const faqs = faqsFor(service.faqQuestions);
+  const faqs = [...faqsFor(service.faqQuestions), ...(service.extraFaqs ?? [])];
   return (
     <>
       <Hero
@@ -92,6 +92,67 @@ export function ServicePageTemplate({ service }: { service: Service }) {
           </p>
         </Container>
       </section>
+
+      {service.sections && service.sections.length > 0 && (
+        <section className="bg-paper">
+          <Container className="py-20 sm:py-24">
+            <div className="grid gap-16">
+              {service.sections.map((sec) => (
+                <div key={sec.heading} className="max-w-4xl">
+                  <SectionHeading title={sec.heading} />
+                  {sec.paragraphs?.map((p) => (
+                    <p key={p} className="mt-6 text-[1.05rem] text-muted">
+                      {p}
+                    </p>
+                  ))}
+                  {sec.bullets && (
+                    <ul className="mt-6 grid gap-3">
+                      {sec.bullets.map((b) => (
+                        <li key={b.text} className="flex items-start gap-3 text-[1.02rem]">
+                          <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-ink text-copper">
+                            <Check className="size-3.5" strokeWidth={3} aria-hidden="true" />
+                          </span>
+                          <span>
+                            {b.label && <strong className="font-semibold">{b.label}: </strong>}
+                            {b.text}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {sec.table && (
+                    <div className="mt-8 overflow-x-auto">
+                      <table className="w-full min-w-[36rem] border-collapse text-left text-[0.97rem]">
+                        <thead>
+                          <tr className="border-b-2 border-ink/30">
+                            {sec.table.head.map((h) => (
+                              <th key={h} scope="col" className="py-3 pr-4 font-semibold">
+                                {h}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {sec.table.rows.map((row) => (
+                            <tr key={row[0]} className="border-b border-ink/12 align-top">
+                              {row.map((cell, i) => (
+                                <td key={i} className={i === 0 ? "py-3 pr-4 font-semibold" : "py-3 pr-4 text-muted"}>
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+                  {sec.note && <p className="mt-6 text-[0.97rem] text-muted">{sec.note}</p>}
+                </div>
+              ))}
+            </div>
+          </Container>
+        </section>
+      )}
 
       <ProcessSteps />
 
