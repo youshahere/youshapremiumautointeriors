@@ -98,7 +98,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
           <Container className="py-20 sm:py-24">
             <div className="grid gap-16">
               {service.sections.map((sec) => (
-                <div key={sec.heading} className="max-w-4xl">
+                <div key={sec.heading} className="min-w-0 max-w-4xl">
                   <SectionHeading title={sec.heading} />
                   {sec.paragraphs?.map((p) => (
                     <p key={p} className="mt-6 text-[1.05rem] text-muted">
