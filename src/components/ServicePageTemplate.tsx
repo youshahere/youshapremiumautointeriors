@@ -98,7 +98,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
           <Container className="py-20 sm:py-24">
             <div className="grid gap-16">
               {service.sections.map((sec) => (
-                <div key={sec.heading} className="max-w-4xl">
+                <div key={sec.heading} className="min-w-0 max-w-4xl">
                   <SectionHeading title={sec.heading} />
                   {sec.paragraphs?.map((p) => (
                     <p key={p} className="mt-6 text-[1.05rem] text-muted">
@@ -147,6 +147,18 @@ export function ServicePageTemplate({ service }: { service: Service }) {
                     </div>
                   )}
                   {sec.note && <p className="mt-6 text-[0.97rem] text-muted">{sec.note}</p>}
+                  {sec.links && sec.links.length > 0 && (
+                    <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+                      {sec.links.map((l) => (
+                        <li key={l.href}>
+                          <Link href={l.href} className="inline-flex items-center gap-1.5 font-semibold text-copper-deep underline underline-offset-4 hover:text-copper">
+                            {l.label}
+                            <ArrowRight className="size-4" aria-hidden="true" />
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               ))}
             </div>

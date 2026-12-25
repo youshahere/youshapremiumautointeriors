@@ -45,6 +45,8 @@ export type ServiceSection = {
   bullets?: { label?: string; text: string }[];
   table?: { head: string[]; rows: string[][] };
   note?: string;
+  /** Optional internal links shown under the section. */
+  links?: { href: string; label: string }[];
 };
 
 export const services: Service[] = [
@@ -55,10 +57,11 @@ export const services: Service[] = [
     icon: Armchair,
     blurb: "Seats, door pads, armrests and steering wheels, cut and stitched around your vehicle.",
     eyebrow: "Premium Car Upholstery",
-    headline: "Customised Around Your Vehicle.",
+    headline: "Car Upholstery in Mumbai, Customised Around Your Vehicle",
     intro: [
+      "Yousha is a three-generation family upholstery workshop at Worli Naka, Mumbai. We re-upholster car seats, door pads, roof linings, armrests and steering wheels, and we build complete custom car interiors.",
       "Every car has its own seat geometry, its own bolsters, its own wear. We do not fit a generic cover and call it done. Each panel is measured, patterned and stitched around the vehicle it goes into.",
-      "Leather, leatherette or fabric, plain or quilted, single-tone or dual-tone: you choose the character, and our workshop builds it.",
+      "Most interiors wear out in more than one place at once: a torn driver's seat, a sagging roof, a peeling door pad. We handle all of it in the same workshop, so the colours, grain and stitching match across the cabin.",
     ],
     itemsHeading: "What we upholster",
     items: [
@@ -77,15 +80,93 @@ export const services: Service[] = [
       "Gear-knob and trim finishing",
     ],
     closing: "Comfort you can feel. Finish you can see.",
+    sections: [
+      {
+        heading: "Complete car interior work under one roof",
+        bullets: [
+          { label: "Seat upholstery", text: "leatherette or fabric, plain, quilted, perforated or dual-tone." },
+          { label: "Custom seat covers", text: "made-to-fit covers in 17 designs and 55 colours." },
+          { label: "Seat foam and cushion restoration", text: "collapsed foam rebuilt and seats reshaped." },
+          { label: "Door pad upholstery", text: "door panels, door walls, handles and armrests." },
+          { label: "Roof lining (headliner)", text: "sagging roof liners replaced, with pillars and sunroof surrounds." },
+          { label: "Finishing", text: "centre console, armrest, gear-knob and steering-wheel wrapping." },
+        ],
+        links: [
+          { href: "/services/car-seat-covers", label: "Car seat covers" },
+          { href: "/services/roof-liner-repair", label: "Roof liner repair" },
+        ],
+      },
+      {
+        heading: "Leatherette or fabric?",
+        table: {
+          head: ["Material", "Look and feel", "Good for"],
+          rows: [
+            ["Composite leather (leatherette)", "Leather look, easy to wipe, 0.9 to 1.2 mm", "Most family cars, SUVs, premium cars and fleets"],
+            ["Fabric", "Breathable and soft, cooler in summer", "Daily drivers and cars with factory-fabric seats"],
+          ],
+        },
+        note: "You can see and touch every material and colour at our workshop before you decide, or ask for photos on WhatsApp.",
+      },
+      {
+        heading: "Repair, re-upholster or re-cover?",
+        paragraphs: [
+          "We inspect first and tell you plainly what your car needs. A single torn panel can often be repaired on its own. A seat with worn foam needs the cushion rebuilt before new upholstery goes on. If you only want a fresh look over sound seats, a custom seat cover is the most affordable option.",
+        ],
+        links: [
+          { href: "/services/seat-repair", label: "Seat repair and restoration" },
+          { href: "/services/car-seat-covers", label: "Custom seat covers" },
+        ],
+      },
+      {
+        heading: "Car upholstery prices in Mumbai",
+        paragraphs: [
+          "The price depends on the car, the material and how many seats and panels are done. Send us your car model and a few photos of the interior on WhatsApp and we will reply with a quote. Custom seat covers alone usually cost ₹10,000 to ₹20,000 a set, including GST.",
+        ],
+      },
+      {
+        heading: "Cars we work on",
+        paragraphs: [
+          "Hatchbacks, sedans, SUVs and MUVs from Maruti Suzuki, Hyundai, Tata, Mahindra, Toyota, Honda and Kia, and premium cars from BMW, Mercedes-Benz, Audi, Jaguar, Land Rover and MINI. We also restore classic and vintage interiors.",
+          "Planning to change the whole look of the cabin, not just repair it? See car interior modification.",
+        ],
+        links: [
+          { href: "/services/car-interior-modification", label: "Car interior modification" },
+          { href: "/services/luxury-car-interiors", label: "Luxury and premium car interiors" },
+        ],
+      },
+      {
+        heading: "Why car owners in Mumbai choose Yousha",
+        bullets: [
+          { text: "Family upholsterers since the 1950s: Noor Bhai “Seatwale”, then Sajid Akhter, now Yousha." },
+          { text: "Everything is cut and stitched in our own Worli workshop." },
+          { text: "Honest advice: we repair where repair is enough." },
+          { text: "Private cars as well as dealers, travel companies and fleets." },
+        ],
+      },
+      {
+        heading: "Visit our workshop in Worli",
+        paragraphs: [
+          "Ground Floor, G/9, Plot CS-109/2, Parel Sahyadri CHS, Dainik Shivneri Marg, near Phoenix Palladium, Worli Naka, Mumbai 400018. A short drive from Lower Parel, Prabhadevi, Dadar, Mahalaxmi, Byculla, Bandra and South Mumbai.",
+        ],
+      },
+    ],
+    disclaimer:
+      "Yousha Premium Auto Interiors is an independent workshop. It is not an authorised dealer, service centre or affiliate of any vehicle manufacturer. Brand names are used only to describe the vehicles we work on.",
     faqQuestions: [
       "Can you customise a seat design based on my requirement?",
       "Can you repair only one damaged section?",
     ],
+    extraFaqs: [
+      { q: "Do you do the full car interior in one go?", a: "Yes. Seats, door pads, roof lining and trims can be done together, so everything matches." },
+      { q: "Can I see materials before choosing?", a: "Yes. Visit our Worli workshop to see the swatches, or ask for photos on WhatsApp." },
+      { q: "How much does car upholstery cost in Mumbai?", a: "It depends on the car, the material and how much of the interior is done. Send your car model and photos on WhatsApp for a quote. Custom seat covers usually cost ₹10,000 to ₹20,000 a set, including GST." },
+      { q: "Do you work with dealers and fleets?", a: "Yes. Besides private owners, we work for dealers, travel companies and fleet owners. See our commercial and fleet solutions page." },
+    ],
     waMessage: "Hi Yousha, I'm interested in premium car upholstery.",
     seo: {
-      title: "Premium Car Upholstery in Mumbai | Yousha Premium Auto Interiors",
+      title: "Car Upholstery in Mumbai: Premium Seats & Door Pads | Yousha",
       description:
-        "Custom car upholstery in Mumbai: leather, leatherette and fabric seats, quilted and perforated patterns, door pads, armrests and steering-wheel wraps by a three-generation family workshop.",
+        "Car upholstery and car interior work in Mumbai: seats, door pads, roof lining, armrests and steering wraps, made in our Worli workshop since the 1950s.",
       keyword: "Car upholstery Mumbai",
     },
   },
@@ -223,6 +304,105 @@ export const services: Service[] = [
       description:
         "Custom car interiors in Mumbai: choose materials, diamond quilting, perforation, contrast piping and colour combinations. Custom leather car seats made to order.",
       keyword: "Custom leather car seats Mumbai",
+    },
+  },
+  {
+    slug: "car-interior-modification",
+    image: "vintage-tufted",
+    navLabel: "Car Interior Modification",
+    icon: Sparkles,
+    blurb: "A new look for the whole cabin: seats, door pads, roof lining and trims in one matching design.",
+    eyebrow: "Car Interior Modification",
+    headline: "Car Interior Modification in Mumbai",
+    intro: [
+      "Turn a standard cabin into the interior you actually want. At our Worli Naka workshop we redesign and re-trim car interiors: seats, door pads, roof lining, steering wheel, armrests and console, in one matching design.",
+      "If you drive a premium car abroad or in the family and want the same look and comfort in the car you keep in Mumbai, we can help. We bring those details to family SUVs, MUVs and sedans, not only to luxury cars.",
+      "Three generations of upholstery work stand behind every interior. Our family has been making car seats in Mumbai since the 1950s.",
+    ],
+    itemsHeading: "What an interior modification can include",
+    items: [
+      "Seats re-upholstered in a new design",
+      "Diamond and quilted stitching",
+      "Perforated inserts",
+      "Dual-tone colours and contrast piping",
+      "Door pads and armrests re-trimmed to match",
+      "Roof lining in a new colour or fabric",
+      "Steering-wheel wrapping",
+      "Console and gear-knob finishing",
+      "Seat foam rebuilt for comfort",
+      "Made-to-fit seat covers as a lighter option",
+    ],
+    closing: "One design, carried through the whole cabin.",
+    sections: [
+      {
+        heading: "Custom car interiors, designed with you",
+        paragraphs: [
+          "Every modification starts with a conversation, not a catalogue. Tell us how you use the car and the look you want, or show us a photo of an interior you like. We suggest what suits the car and its seats.",
+          "You choose the materials, colours, stitching and quilting. See the physical swatches at our workshop, or ask for photos on WhatsApp, before anything is cut.",
+        ],
+        links: [
+          { href: "/services/custom-interiors", label: "Custom interior design options" },
+          { href: "/services/car-upholstery", label: "Car upholstery" },
+        ],
+      },
+      {
+        heading: "A luxury interior feel, in the car you drive here",
+        paragraphs: [
+          "Premium cars set the standard: tight, even stitching, panels that line up, padding that feels soft but holds its shape. We bring those details to hatchbacks, sedans, SUVs and MUVs such as the Tata Hexa and Safari, Toyota Innova Crysta and Fortuner, and Mahindra XUV700.",
+          "For Mercedes-Benz, BMW, Audi and other premium cars, see our luxury and premium vehicle interiors page.",
+        ],
+        links: [{ href: "/services/luxury-car-interiors", label: "Luxury and premium car interiors" }],
+      },
+      {
+        heading: "Restoration first, where the car needs it",
+        paragraphs: [
+          "In an older car, modification often starts with restoration: collapsed foam rebuilt, torn upholstery replaced, a sagging roof lining renewed and worn trims refinished. Classic and vintage cars are restored with respect for the original design.",
+        ],
+        links: [
+          { href: "/services/seat-repair", label: "Seat repair" },
+          { href: "/services/roof-liner-repair", label: "Roof liner repair" },
+          { href: "/services/vintage-car-restoration", label: "Classic and vintage restoration" },
+        ],
+      },
+      {
+        heading: "Living outside India? Plan it on WhatsApp",
+        paragraphs: [
+          "If you work in the Gulf or elsewhere and keep a car in Mumbai, you can plan the whole interior from where you are.",
+        ],
+        bullets: [
+          { label: "Share", text: "send photos of your car's interior and the look you want on WhatsApp at +91 86552 98341." },
+          { label: "Design and quote", text: "we reply with design suggestions, material and colour photos, and a written quote." },
+          { label: "Timing", text: "tell us your travel dates and we plan the work around your visit home." },
+        ],
+      },
+      {
+        heading: "Car interior modification prices",
+        paragraphs: [
+          "The price depends on the car and how much of the cabin changes. Send us your car model and a few photos on WhatsApp for a quote. Custom seat covers alone usually cost ₹10,000 to ₹20,000 a set, including GST.",
+        ],
+      },
+      {
+        heading: "Visit our Worli workshop",
+        paragraphs: [
+          "Ground Floor, G/9, Plot CS-109/2, Parel Sahyadri CHS, Dainik Shivneri Marg, near Phoenix Palladium, Worli Naka, Mumbai 400018. Easy to reach from Lower Parel, Prabhadevi, Dadar, Mahalaxmi, Byculla, Bandra and South Mumbai.",
+        ],
+      },
+    ],
+    disclaimer:
+      "Yousha Premium Auto Interiors is an independent workshop. It is not an authorised dealer, service centre or affiliate of any vehicle manufacturer. Brand and model names are used only to describe the vehicles we work on.",
+    faqQuestions: ["Can you customise a seat design based on my requirement?"],
+    extraFaqs: [
+      { q: "What does car interior modification include?", a: "Anything from new seat upholstery to a full cabin: seats, door pads, roof lining, steering wheel, armrests and console, done in one matching design." },
+      { q: "Can you make a family SUV feel like a luxury car inside?", a: "We can give it luxury-style details: quilted or perforated seats, dual-tone colours, contrast stitching, matching door pads and a fresh roof lining. Show us an interior you like as a reference." },
+      { q: "I live outside India. Can I plan the work remotely?", a: "Yes. Send photos and your ideas on WhatsApp at +91 86552 98341. We reply with design suggestions and a quote, and plan the work around your travel dates." },
+      { q: "Do I have to change everything at once?", a: "No. You can start with the seats and add door pads, roof lining or the steering wheel later in the same design." },
+    ],
+    waMessage: "Hi Yousha, I'd like to modify my car's interior. Can we talk?",
+    seo: {
+      title: "Car Interior Modification in Mumbai | Custom Interiors | Yousha",
+      description:
+        "Car interior modification in Mumbai: seats, door pads, roof lining and trims in one matching design, made in our Worli workshop. Planned on WhatsApp from abroad.",
+      keyword: "Car interior modification Mumbai",
     },
   },
   {
