@@ -35,7 +35,16 @@ export function LocalBusinessJsonLd() {
         },
         areaServed: { "@type": "City", name: "Mumbai" },
         priceRange: "₹₹",
-        sameAs: [],
+        hasMap: site.profiles.googleMaps,
+        openingHoursSpecification: [
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            opens: site.hours.opens,
+            closes: site.hours.closes,
+          },
+        ],
+        sameAs: [site.profiles.googleMaps, site.profiles.youtube],
       }}
     />
   );

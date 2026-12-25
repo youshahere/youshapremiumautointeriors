@@ -13,7 +13,7 @@ import { CTASection } from "@/components/CTASection";
 import { commercial, faqsFor } from "@/data/content";
 
 export const metadata: Metadata = {
-  title: "Fleet & Commercial Vehicle Interiors | Travel, Hotel & Chauffeur Fleets Mumbai",
+  title: "Fleet & Commercial Vehicle Interiors Mumbai",
   description:
     "Premium seating, custom upholstery and fleet restoration for travel companies, hotels, chauffeur services, tour operators and corporate transport in Mumbai.",
   alternates: { canonical: "/commercial-solutions" },

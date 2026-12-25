@@ -15,7 +15,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: service.seo.title },
     description: service.seo.description,
     alternates: { canonical: `/services/${service.slug}` },
-    openGraph: { title: service.seo.title, description: service.seo.description, url: `/services/${service.slug}` },
+    openGraph: {
+      title: service.seo.title,
+      description: service.seo.description,
+      url: `/services/${service.slug}`,
+      // Setting openGraph here replaces the site-wide one, so repeat the shared link-preview picture.
+      images: [{ url: "/opengraph-image.jpg", width: 1200, height: 630, alt: "Yousha Premium Auto Interiors logo: car upholstery and interiors in Worli, Mumbai" }],
+    },
   };
 }
 

@@ -12,7 +12,7 @@ import { customProjects, faqsFor, medical } from "@/data/content";
 import { whatsappLink } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Medical & Special-Purpose Upholstery Mumbai | Examination Tables, Therapy Couches",
+  title: "Medical Upholstery Mumbai | Therapy & Exam Tables",
   description:
     "Custom upholstery for examination tables, medical couches, patient seating, therapy tables and rehabilitation equipment in Mumbai, made to your dimensions and material requirements.",
   alternates: { canonical: "/medical-upholstery" },
