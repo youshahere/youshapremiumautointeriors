@@ -373,7 +373,6 @@ export const services: Service[] = [
           { label: "Share", text: "send photos of your car's interior and the look you want on WhatsApp at +91 86552 98341." },
           { label: "Design and quote", text: "we reply with design suggestions, material and colour photos, and a written quote." },
           { label: "Timing", text: "tell us your travel dates and we plan the work around your visit home." },
-          { label: "Updates", text: "we share photos of the work on WhatsApp as it progresses." },
         ],
       },
       {
