@@ -17,20 +17,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "/prices" },
 };
 
-function ConceptLabel() {
-  return (
-    <span className="absolute bottom-2 right-2 rounded-full bg-black/70 px-2.5 py-1 text-[0.68rem] font-semibold uppercase tracking-[0.08em] text-white">
-      AI concept image
-    </span>
-  );
-}
-
 function PriceCard({ item }: { item: PriceItem }) {
   return (
     <article className="panel-stitch flex h-full flex-col overflow-hidden rounded-2xl bg-paper [--stitch-color:rgb(143_70_32/0.32)]">
       <div className="relative aspect-[960/556] w-full">
         <Image src={item.image} alt={item.imageAlt} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
-        <ConceptLabel />
       </div>
       <div className="flex flex-1 flex-col p-6 sm:p-7">
         <h3 className="text-[1.3rem] leading-tight">{item.title}</h3>
@@ -107,8 +98,7 @@ export default function PricesPage() {
               <li key={s.title} className="overflow-hidden rounded-2xl bg-paper">
                 <div className="relative aspect-[960/556] w-full">
                   <Image src={s.image} alt={s.alt} fill sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
-                  <ConceptLabel />
-                </div>
+                          </div>
                 <p className="px-5 py-4 text-[0.97rem] font-semibold">{s.title}</p>
               </li>
             ))}
@@ -137,14 +127,6 @@ export default function PricesPage() {
             <p>
               <strong className="text-ink">About these prices.</strong> Seat cover prices include GST. All other prices are starting prices
               and GST at 18% is added. We confirm the final price before any work starts.
-            </p>
-            <p>
-              <strong className="text-ink">About the images.</strong> The pictures on this page are AI concept images that show the kind of
-              finish each service gives. They are not photos of cars we have worked on. For real Yousha work, see the{" "}
-              <Link href="/gallery" className="font-semibold underline underline-offset-4">
-                gallery
-              </Link>
-              .
             </p>
             <p className="flex flex-wrap items-center gap-2">
               <Phone className="size-4 text-copper-deep" aria-hidden="true" />

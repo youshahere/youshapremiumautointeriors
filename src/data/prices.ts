@@ -3,8 +3,8 @@
  * Prices come from Yousha's own service cards (Dec 2026). Seat covers follow
  * the live seat cover page: ₹10,000 to ₹20,000 per set INCLUDING GST.
  * All other prices are as on the cards: PLUS GST.
- * Images are AI concept visuals cropped from those cards, not photos of
- * Yousha's own work. Keep the "AI concept image" label visible.
+ * Images are cropped from those cards (illustrative, not photos of specific
+ * finished jobs): don't caption them as customer work.
  */
 
 export type PriceItem = {
@@ -29,10 +29,10 @@ export type PriceGroup = {
 };
 
 export const seatCoverStyles: { title: string; image: string; alt: string }[] = [
-  { title: "Premium 4/5-seater, beige", image: "/images/prices/seat-premium.jpg", alt: "Beige custom seat covers in a sedan, AI concept image" },
-  { title: "7-seater SUV, full cabin", image: "/images/prices/seat-7-seater.jpg", alt: "Beige seat covers across three rows of an SUV, AI concept image" },
-  { title: "Economy, custom colours", image: "/images/prices/seat-economy.jpg", alt: "Brown and cream custom seat covers, AI concept image" },
-  { title: "Dual-tone, bespoke design", image: "/images/prices/seat-dual-tone.jpg", alt: "Dual-tone brown and cream seats, AI concept image" },
+  { title: "Premium 4/5-seater, beige", image: "/images/prices/seat-premium.jpg", alt: "Beige custom seat covers in a sedan" },
+  { title: "7-seater SUV, full cabin", image: "/images/prices/seat-7-seater.jpg", alt: "Beige seat covers across three rows of an SUV" },
+  { title: "Economy, custom colours", image: "/images/prices/seat-economy.jpg", alt: "Brown and cream custom seat covers" },
+  { title: "Dual-tone, bespoke design", image: "/images/prices/seat-dual-tone.jpg", alt: "Dual-tone brown and cream seats" },
 ];
 
 export const priceGroups: PriceGroup[] = [
@@ -48,7 +48,7 @@ export const priceGroups: PriceGroup[] = [
         priceNote: "+ GST",
         points: ["Extends the standard 3-year warranty on our seat work", "Terms apply: ask us for details"],
         image: "/images/prices/seat-warranty.jpg",
-        imageAlt: "Quilted beige seats in an SUV, AI concept image",
+        imageAlt: "Quilted beige seats in an SUV",
         waMessage: "Hi Yousha, I'd like to know about the extended upholstery warranty.",
       },
     ],
@@ -65,7 +65,7 @@ export const priceGroups: PriceGroup[] = [
         priceNote: "+ GST",
         points: ["Custom fit to your car's floor", "Premium cabin finish"],
         image: "/images/prices/floor-premium.jpg",
-        imageAlt: "Black laminated floor in a luxury car cabin, AI concept image",
+        imageAlt: "Black laminated floor in a luxury car cabin",
         waMessage: "Hi Yousha, I'd like a quote for premium floor lamination.",
       },
       {
@@ -76,7 +76,7 @@ export const priceGroups: PriceGroup[] = [
         priceNote: "+ GST",
         points: ["Custom fit", "Easy-care protection"],
         image: "/images/prices/floor-economy.jpg",
-        imageAlt: "Quilted black floor lamination in a compact car, AI concept image",
+        imageAlt: "Quilted black floor lamination in a compact car",
         waMessage: "Hi Yousha, I'd like a quote for floor lamination in my hatchback.",
       },
     ],
@@ -93,7 +93,7 @@ export const priceGroups: PriceGroup[] = [
         priceNote: "+ GST",
         points: ["Leather wrapping", "Tailored grip and finish"],
         image: "/images/prices/steering-leather.jpg",
-        imageAlt: "Perforated leather steering wheel wrap, AI concept image",
+        imageAlt: "Perforated leather steering wheel wrap",
         waMessage: "Hi Yousha, I'd like a genuine leather steering wrap.",
       },
       {
@@ -104,7 +104,7 @@ export const priceGroups: PriceGroup[] = [
         priceNote: "+ GST",
         points: ["Artificial leather", "Professional wrapping"],
         image: "/images/prices/steering-rexine.jpg",
-        imageAlt: "Black rexine steering wheel wrap, AI concept image",
+        imageAlt: "Black rexine steering wheel wrap",
         waMessage: "Hi Yousha, I'd like a rexine steering wheel wrap.",
       },
     ],
@@ -121,7 +121,7 @@ export const priceGroups: PriceGroup[] = [
         priceNote: "+ GST",
         points: ["Restores worn cabin surfaces and components"],
         image: "/images/prices/interior-parts.jpg",
-        imageAlt: "Refurbished beige seats, armrest and door trim, AI concept image",
+        imageAlt: "Refurbished beige seats, armrest and door trim",
         waMessage: "Hi Yousha, I'd like a quote to refurbish some interior parts.",
       },
       {
@@ -131,7 +131,7 @@ export const priceGroups: PriceGroup[] = [
         price: "Price on request",
         points: ["Dashboard, side panels and cushion work", "Send photos on WhatsApp for a quote"],
         image: "/images/prices/dashboard-trim.jpg",
-        imageAlt: "Beige dashboard, door trim and seats, AI concept image",
+        imageAlt: "Beige dashboard, door trim and seats",
         waMessage: "Hi Yousha, I'd like a quote for dashboard / door trim / cushion work.",
       },
     ],
@@ -148,7 +148,7 @@ export const priceGroups: PriceGroup[] = [
         priceNote: "+ GST",
         points: ["Made to measure for your car", "Choice of materials"],
         image: "/images/prices/body-cover.jpg",
-        imageAlt: "Fitted dark grey car body cover with copper piping, AI concept image",
+        imageAlt: "Fitted dark grey car body cover with copper piping",
         waMessage: "Hi Yousha, I'd like a made-to-measure body cover for my car.",
       },
     ],
