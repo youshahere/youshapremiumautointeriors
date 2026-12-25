@@ -134,6 +134,14 @@ export default function PricesPage() {
               <a href={site.phoneHref} className="font-semibold text-ink underline underline-offset-4">
                 {site.phone}
               </a>
+              {site.altPhones.map((p) => (
+                <span key={p.href}>
+                  ·{" "}
+                  <a href={p.href} className="font-semibold text-ink underline underline-offset-4">
+                    {p.label}
+                  </a>
+                </span>
+              ))}
             </p>
           </div>
         </Container>

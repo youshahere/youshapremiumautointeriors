@@ -64,9 +64,16 @@ export function Footer() {
             </p>
             <p className="flex gap-3">
               <Phone className="mt-1 size-4 shrink-0 text-copper" aria-hidden="true" />
-              <a href={site.phoneHref} className="hover:text-copper-light">
-                {site.phone}
-              </a>
+              <span className="flex flex-col gap-1">
+                <a href={site.phoneHref} className="hover:text-copper-light">
+                  {site.phone}
+                </a>
+                {site.altPhones.map((p) => (
+                  <a key={p.href} href={p.href} className="hover:text-copper-light">
+                    {p.label}
+                  </a>
+                ))}
+              </span>
             </p>
             <p className="flex gap-3">
               <MessageCircle className="mt-1 size-4 shrink-0 text-copper" aria-hidden="true" />

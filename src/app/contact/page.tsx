@@ -54,6 +54,11 @@ export default function ContactPage() {
                   <a href={site.phoneHref} className="text-lg font-medium hover:text-muted">
                     {site.phone}
                   </a>
+                  {site.altPhones.map((p) => (
+                    <a key={p.href} href={p.href} className="block text-lg font-medium hover:text-muted">
+                      {p.label}
+                    </a>
+                  ))}
                 </span>
               </p>
               <p className="flex gap-4">
