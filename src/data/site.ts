@@ -45,6 +45,7 @@ export const nav = {
     { label: "Home", href: "/" },
     { label: "About & Heritage", href: "/about" },
     { label: "Gallery", href: "/gallery" },
+    { label: "Services & Prices", href: "/prices" },
     { label: "FAQ", href: "/faq" },
     { label: "Contact", href: "/contact" },
   ],
