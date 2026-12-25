@@ -80,6 +80,9 @@ export default function PricesPage() {
             <p className="mt-3 font-display text-[clamp(2rem,4.4vw,3rem)] font-semibold leading-tight">
               ₹10,000 to ₹20,000 <span className="text-lg font-medium text-[#cfd9d3]">including GST</span>
             </p>
+            <p className="mt-3 text-lg font-semibold text-paper">
+              7-seaters: ₹12,000 to ₹22,000 <span className="font-medium text-[#cfd9d3]">including GST</span>
+            </p>
             <p className="mt-3 max-w-2xl text-[#cfd9d3]">
               The exact price depends on the car, the design and the material. Dual-tone and bespoke designs are priced on request.
             </p>
