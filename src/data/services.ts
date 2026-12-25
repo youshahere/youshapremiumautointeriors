@@ -153,7 +153,7 @@ export const services: Service[] = [
       {
         heading: "Seat cover prices in Mumbai",
         paragraphs: [
-          "The price depends on the car, the design and the material. Send us your car model and a photo of your seats on WhatsApp and we will reply with an exact quote.",
+          "A full set of Yousha custom seat covers usually costs between ₹10,000 and ₹20,000, including GST. The exact price depends on the car, the design and the material. Send us your car model and a photo of your seats on WhatsApp and we will reply with an exact quote.",
         ],
       },
       {
@@ -174,6 +174,7 @@ export const services: Service[] = [
       "Yousha Premium Auto Interiors is an independent workshop. It is not an authorised dealer, service centre or affiliate of any vehicle manufacturer. Brand names are used only to describe the vehicles we make seat covers for.",
     faqQuestions: [],
     extraFaqs: [
+      { q: "How much do custom car seat covers cost in Mumbai?", a: "A full set usually costs between ₹10,000 and ₹20,000 including GST, depending on the car, the design and the material. Send us your car model on WhatsApp for an exact quote." },
       { q: "Are your seat covers custom-made or universal?", a: "Custom-made. Every set is cut to the seat pattern of your car's make, model and year." },
       { q: "Which seat cover material is best for Mumbai weather?", a: "Luxe Grain has a cotton-felt backing that helps keep the seat cooler on hot days. Daily Tuff is the toughest for heavy daily use." },
       { q: "Will seat covers affect my side airbags?", a: "Our covers have cut-outs and openings around airbag seams so the cover does not block them. Tell us if your seats have side airbags when you book." },
@@ -185,7 +186,7 @@ export const services: Service[] = [
     seo: {
       title: "Custom Car Seat Covers in Mumbai, Made to Fit | Yousha",
       description:
-        "Custom-fit car seat covers made in our Worli, Mumbai workshop. 17 designs, 55 colours, 3 leatherette grades, cut to your car's seats and fitted by us.",
+        "Custom-fit car seat covers made in our Worli, Mumbai workshop, ₹10,000 to ₹20,000 a set incl. GST. 17 designs, 55 colours, cut to your car's seats.",
       keyword: "Car seat covers Mumbai",
     },
   },
