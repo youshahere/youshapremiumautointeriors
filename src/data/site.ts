@@ -6,6 +6,11 @@ export const site = {
   phone: "+91 86552 98341",
   phoneHref: "tel:+918655298341",
   whatsappNumber: "918655298341",
+  /** Extra call numbers, shown after the main number (footer, contact, prices). */
+  altPhones: [
+    { label: "+91 98194 78648", href: "tel:+919819478648" },
+    { label: "+91 98217 88778", href: "tel:+919821788778" },
+  ],
   email: "info@yousha.in",
   address: {
     line1: "Ground Floor, G/9, Plot CS-109/2, Parel Sahyadri CHS",
@@ -45,6 +50,7 @@ export const nav = {
     { label: "Home", href: "/" },
     { label: "About & Heritage", href: "/about" },
     { label: "Gallery", href: "/gallery" },
+    { label: "Services & Prices", href: "/prices" },
     { label: "FAQ", href: "/faq" },
     { label: "Contact", href: "/contact" },
   ],

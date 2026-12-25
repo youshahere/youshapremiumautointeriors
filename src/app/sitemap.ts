@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/accessible-seating",
     "/commercial-solutions",
     "/medical-upholstery",
+    "/prices",
     "/gallery",
     "/faq",
     "/contact",
