@@ -17,7 +17,7 @@ and Google and social posts arrive as drafts until the owner approves them.
 | SEO manager | Monday, after research | Reads the research and Search Console notes, picks this week's work: 1 blog post, 3 Google posts, at most 1 small page fix | `reports/YYYY-MM-DD-plan.md` |
 | Writer | Tuesday | Writes the blog post into `src/data/blog.ts` and the week's Google/social posts | Pull request + `reports/YYYY-MM-DD-posts.md` |
 | QA | Same run as the writer, before the PR opens | Checks facts, phone number, brand rules, no ranking risk, build passes | QA section in the PR |
-| Publisher | After the owner merges and approves posts | Schedules approved posts through Buffer on the Yousha channels | Buffer queue |
+| Publisher | After the owner approves posts | Queues approved posts in the Yousha Buffer (connector labelled youshapremium): Google profile + Facebook | Buffer queue |
 
 ## Weekly flow
 

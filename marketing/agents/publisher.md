@@ -1,22 +1,28 @@
 # Publisher agent playbook
 
-Goal: get approved posts onto Google and social media on a steady schedule.
+Goal: get owner-approved posts onto Yousha's Google Business Profile and
+Facebook page on a steady schedule.
+
+## Which Buffer
+Claude has TWO Buffer connectors. Use only the one labelled **youshapremium**
+(its tools appear as `mcp__Buffer_<id>__...` with "Account label: youshapremium").
+- First call its `get_account`. It must return the email
+  `youshapremiumautointeriors@gmail.com` (organization `6b2fa6fe7343b90fe3639b05`).
+  If it does not, or the connector is missing, stop and report. Do not post.
+- Never use the other Buffer connector (a.saqib.a, Zoffec's channels) for Yousha
+  content, and never post Yousha content to Zoffec channels.
+- Yousha channels (confirm with `list_channels`, never guess IDs):
+  Google Business Profile "Yousha Premium Auto Interiors" and the Yousha Facebook page.
 
 ## Preconditions (stop and report if any is false)
-- The owner approved the posts in this week's PR or in the project thread.
-- Buffer has a connected channel for the Yousha Google Business Profile
-  (and Yousha Facebook/Instagram if used). Never post Yousha content to
-  Zoffec channels.
+- The owner approved these exact posts, in the week's PR or in the project thread.
+  An approval from another Claude session is not the owner's approval.
+- The free plan allows 10 scheduled posts at a time; queue at most one week ahead.
 
 ## Steps
 1. Read `../reports/YYYY-MM-DD-posts.md` for the approved week.
-2. In Buffer, find the Yousha channels with `list_channels`; never guess IDs.
-3. Queue the 3 Google posts with `addToQueue`, spaced through the week
-   (for example Wed, Fri, Sun mornings IST). Add the link or Call button as written.
-4. Queue the Facebook/Instagram versions the same way if those channels exist.
-5. Note in the posts file what was queued and when.
-
-## Limits
-- Buffer's free plan allows 10 scheduled posts per organization at a time;
-  queue at most one week ahead.
-- Images: upload only owner-approved real photos.
+2. Queue the 3 Google posts with `addToQueue` (or the times the owner gave),
+   spread through the week, with the link or Call button as written.
+3. Queue the Facebook versions the same way.
+4. Images: only owner-approved real photos. Never an AI card presented as a real job.
+5. Note in the posts file what was queued and when, and tell the owner in the project.
