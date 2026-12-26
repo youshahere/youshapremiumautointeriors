@@ -12,7 +12,8 @@ Claude has TWO Buffer connectors. Use only the one labelled **youshapremium**
 - Never use the other Buffer connector (a.saqib.a, Zoffec's channels) for Yousha
   content, and never post Yousha content to Zoffec channels.
 - Yousha channels (confirm with `list_channels`, never guess IDs):
-  Google Business Profile "Yousha Premium Auto Interiors" and the Yousha Facebook page.
+  Google Business Profile "Yousha Premium Auto Interiors", the Yousha Facebook page,
+  and Instagram business account yousha270225.
 
 ## Preconditions (stop and report if any is false)
 - The owner approved these exact posts, in the week's PR or in the project thread.
@@ -23,6 +24,7 @@ Claude has TWO Buffer connectors. Use only the one labelled **youshapremium**
 1. Read `../reports/YYYY-MM-DD-posts.md` for the approved week.
 2. Queue the 3 Google posts with `addToQueue` (or the times the owner gave),
    spread through the week, with the link or Call button as written.
-3. Queue the Facebook versions the same way.
+3. Queue the Facebook and Instagram versions the same way. Instagram needs an
+   image: if no owner-approved photo is given, skip Instagram and say so.
 4. Images: only owner-approved real photos. Never an AI card presented as a real job.
 5. Note in the posts file what was queued and when, and tell the owner in the project.
