@@ -22,6 +22,7 @@ Write `../reports/YYYY-MM-DD-posts.md` with the 3 posts from the plan:
   or "Learn more" with a yousha.in URL). No hashtags on Google.
 - Facebook version and Instagram caption: shorter, up to 5 hashtags, Hinglish line optional.
   Instagram always needs an image, so name the owner photo it should use.
+- Then run the creative playbook (`creative.md`) to make a poster for each post.
 - Suggested image: a real Yousha photo path from the owner-approved set, or
   "OWNER PHOTO NEEDED". Never an AI card presented as a real job.
 

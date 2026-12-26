@@ -16,6 +16,7 @@ and Google and social posts arrive as drafts until the owner approves them.
 | Research | Monday | Checks the top competitors, a small set of rank checks, new competitor pages and offers, premium-brand search ideas | `reports/YYYY-MM-DD-research.md` |
 | SEO manager | Monday, after research | Reads the research and Search Console notes, picks this week's work: 1 blog post, 3 Google posts, at most 1 small page fix | `reports/YYYY-MM-DD-plan.md` |
 | Writer | Tuesday | Writes the blog post into `src/data/blog.ts` and the week's Google/social posts | Pull request + `reports/YYYY-MM-DD-posts.md` |
+| Creative | Same run as the writer | Makes a poster per post in the approved design (real photos as before/after; catalogue visuals tagged "Style shown") | PNG in `/mnt/project-files/posters/` |
 | QA | Same run as the writer, before the PR opens | Checks facts, phone number, brand rules, no ranking risk, build passes | QA section in the PR |
 | Publisher | After the owner approves posts | Queues approved posts in the Yousha Buffer (connector labelled youshapremium): Google profile, Facebook, Instagram | Buffer queue |
 
