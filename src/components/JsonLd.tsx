@@ -1,5 +1,6 @@
 import { site } from "@/data/site";
 import type { FAQ } from "@/data/content";
+import type { BlogPost } from "@/data/blog";
 
 function Script({ data }: { data: object }) {
   return (
@@ -62,6 +63,27 @@ export function FaqJsonLd({ faqs }: { faqs: FAQ[] }) {
           name: f.q,
           acceptedAnswer: { "@type": "Answer", text: f.a },
         })),
+      }}
+    />
+  );
+}
+
+export function ArticleJsonLd({ post }: { post: BlogPost }) {
+  const url = `${site.url}/blog/${post.slug}`;
+  return (
+    <Script
+      data={{
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        headline: post.title,
+        description: post.description,
+        datePublished: post.date,
+        dateModified: post.updated ?? post.date,
+        mainEntityOfPage: url,
+        url,
+        image: `${site.url}/opengraph-image.jpg`,
+        author: { "@type": "Organization", name: site.name, url: site.url },
+        publisher: { "@id": `${site.url}/#business` },
       }}
     />
   );

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/data/site";
 import { services } from "@/data/services";
+import { posts } from "@/data/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -16,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/gallery",
     "/faq",
     "/contact",
+    ...(posts.length ? ["/blog", ...posts.map((p) => `/blog/${p.slug}`)] : []),
   ];
   return routes.map((path) => ({
     url: `${site.url}${path}`,

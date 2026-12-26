@@ -58,6 +58,7 @@ export const nav = {
     { label: "Gallery", href: "/gallery" },
     { label: "Services & Prices", href: "/prices" },
     { label: "FAQ", href: "/faq" },
+    { label: "Car Care Blog", href: "/blog" },
     { label: "Contact", href: "/contact" },
   ],
   footerSpecialist: [
