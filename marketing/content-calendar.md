@@ -10,7 +10,7 @@ questions and link to the service page.
 | Leather seat care for luxury cars in Mumbai | luxury car leather seat repair mumbai | seat-repair, luxury-car-interiors | drafted (first post) |
 | Mercedes-Benz seat repair: common problems by model | mercedes seat repair mumbai | luxury-car-interiors, seat-repair | idea (needs owner's Mercedes job photos/models) |
 | BMW interior wear points and fixes | bmw interior repair mumbai | luxury-car-interiors | idea |
-| Seat covers vs re-upholstery for premium cars | leather seat covers vs upholstery | car-seat-covers, car-upholstery | idea |
+| Seat covers vs re-upholstery for premium cars | leather seat covers vs upholstery | car-seat-covers, car-upholstery | drafted (week of 29 Dec) |
 | Choosing seat covers for Fortuner / Innova Crysta | innova crysta seat covers mumbai | car-seat-covers | idea |
 | Why roof lining sags in Mumbai (informational) | why car roof lining sags | roof-liner-repair | idea (careful: do not compete with roof-liner page title) |
 | Sunroof cars: roof fabric and sunroof surround care | sunroof headliner repair | roof-liner-repair | idea |
