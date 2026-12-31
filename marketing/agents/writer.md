@@ -16,11 +16,13 @@ Goal: produce this week's blog post and posts, exactly as the plan says.
   No prices except those on /prices. No customer stories or job claims.
 - Pick `image` from existing keys in `src/data/images.ts`.
 
-## Posts (Google Business Profile, Facebook, Instagram)
+## Posts (Google Business Profile, Facebook, Instagram yousha270225)
 Write `../reports/YYYY-MM-DD-posts.md` with the 3 posts from the plan:
 - Google post: 80 to 250 words, one clear call to action ("Call" with 86552 98341
   or "Learn more" with a yousha.in URL). No hashtags on Google.
-- Facebook/Instagram version: shorter, up to 5 hashtags, Hinglish line optional.
+- Facebook version and Instagram caption: shorter, up to 5 hashtags, Hinglish line optional.
+  Instagram always needs an image, so name the owner photo it should use.
+- Then run the creative playbook (`creative.md`) to make a poster for each post.
 - Suggested image: a real Yousha photo path from the owner-approved set, or
   "OWNER PHOTO NEEDED". Never an AI card presented as a real job.
 
