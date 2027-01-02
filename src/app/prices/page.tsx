@@ -38,11 +38,16 @@ function PriceCard({ item }: { item: PriceItem }) {
             </li>
           ))}
         </ul>
-        <div className="mt-6">
+        <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2">
           <Button href={whatsappLink(item.waMessage)} variant="whatsapp" size="sm" event="whatsapp_click" eventLabel={`prices-${item.id}`}>
             <MessageCircle className="size-4" aria-hidden="true" />
             Ask on WhatsApp
           </Button>
+          {item.href && (
+            <Link href={item.href} className="inline-flex min-h-11 items-center text-sm font-semibold text-ink underline underline-offset-4">
+              More details
+            </Link>
+          )}
         </div>
       </div>
     </article>

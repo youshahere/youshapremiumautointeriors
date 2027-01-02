@@ -59,6 +59,7 @@ export const priceGroups: PriceGroup[] = [
     items: [
       {
         id: "floor-premium",
+        href: "/services/car-floor-lamination",
         title: "Premium Car Floor Lamination",
         subtitle: "Luxury cars",
         price: "₹8,000",
@@ -70,6 +71,7 @@ export const priceGroups: PriceGroup[] = [
       },
       {
         id: "floor-economy",
+        href: "/services/car-floor-lamination",
         title: "Economy Car Floor Lamination",
         subtitle: "Hatchbacks and compacts",
         price: "₹4,000 to ₹5,000",
@@ -87,6 +89,7 @@ export const priceGroups: PriceGroup[] = [
     items: [
       {
         id: "steering-leather",
+        href: "/services/steering-wheel-wrapping",
         title: "Genuine Leather Steering Wrap",
         subtitle: "Custom hand-stitching",
         price: "₹6,000",
@@ -98,6 +101,7 @@ export const priceGroups: PriceGroup[] = [
       },
       {
         id: "steering-rexine",
+        href: "/services/steering-wheel-wrapping",
         title: "Rexine Steering Wheel Wrap",
         subtitle: "Affordable custom finish",
         price: "₹2,500",
@@ -126,6 +130,7 @@ export const priceGroups: PriceGroup[] = [
       },
       {
         id: "dashboard-trim",
+        href: "/services/dashboard-leather-wrapping",
         title: "Dashboard, Door Trim and Cushion",
         subtitle: "Custom interior finish",
         price: "Price on request",
