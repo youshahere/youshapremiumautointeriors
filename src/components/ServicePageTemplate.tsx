@@ -9,7 +9,7 @@ import { Button } from "@/components/Button";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { FAQAccordion } from "@/components/FAQAccordion";
-import { FaqJsonLd } from "@/components/JsonLd";
+import { FaqJsonLd, ServiceJsonLd } from "@/components/JsonLd";
 import { CTASection } from "@/components/CTASection";
 import { ProcessSteps } from "@/components/ProcessSteps";
 
@@ -181,6 +181,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
       )}
 
       <CTASection waMessage={service.waMessage} />
+      <ServiceJsonLd service={service} />
     </>
   );
 }

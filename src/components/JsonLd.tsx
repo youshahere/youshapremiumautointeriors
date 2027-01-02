@@ -1,6 +1,7 @@
 import { site } from "@/data/site";
 import type { FAQ } from "@/data/content";
 import type { BlogPost } from "@/data/blog";
+import { services, type Service } from "@/data/services";
 
 function Script({ data }: { data: object }) {
   return (
@@ -19,9 +20,13 @@ export function LocalBusinessJsonLd() {
         "@type": ["AutoRepair", "LocalBusiness"],
         "@id": `${site.url}/#business`,
         name: site.name,
+        alternateName: ["Yousha", "Yousha Auto Interiors"],
         url: site.url,
+        logo: `${site.url}/images/brand/yousha-logo.png`,
+        image: `${site.url}/opengraph-image.jpg`,
+        slogan: site.tagline,
         description:
-          "Three-generation family workshop in Worli, Mumbai for premium car upholstery, luxury and vintage interior restoration, roof-liner repair and accessible swivel seating.",
+          "Three-generation family workshop in Worli, Mumbai for car roof lining (headliner) repair, car seat repair and custom seat covers, premium and luxury car upholstery, vintage interior restoration and accessible swivel seating. Pickup and drop available across Mumbai.",
         telephone: site.phone,
         email: site.email,
         foundingDate: "1950",
@@ -34,8 +39,41 @@ export function LocalBusinessJsonLd() {
           postalCode: site.address.postalCode,
           addressCountry: site.address.country,
         },
-        areaServed: { "@type": "City", name: "Mumbai" },
+        geo: { "@type": "GeoCoordinates", latitude: 18.9964, longitude: 72.8225 },
+        areaServed: [
+          { "@type": "City", name: "Mumbai" },
+          { "@type": "City", name: "Navi Mumbai" },
+          { "@type": "City", name: "Thane" },
+        ],
         priceRange: "₹₹",
+        currenciesAccepted: "INR",
+        paymentAccepted: "Cash, Credit Card, Debit Card, UPI",
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "customer service",
+          telephone: site.phone,
+          email: site.email,
+          areaServed: "IN",
+        },
+        knowsAbout: [
+          "Car roof lining repair",
+          "Car headliner replacement",
+          "Sagging roof liner repair",
+          "Car seat repair",
+          "Custom car seat covers",
+          "Car upholstery",
+          "Luxury car interiors",
+          "Vintage car interior restoration",
+          "Accessible swivel seats",
+        ],
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "Car interior services",
+          itemListElement: services.map((s) => ({
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: s.navLabel, url: `${site.url}/services/${s.slug}` },
+          })),
+        },
         hasMap: site.profiles.googleMaps,
         openingHoursSpecification: [
           {
@@ -86,5 +124,38 @@ export function ArticleJsonLd({ post }: { post: BlogPost }) {
         publisher: { "@id": `${site.url}/#business` },
       }}
     />
+  );
+}
+
+/** Per-service schema: what the page offers, who provides it, where. */
+export function ServiceJsonLd({ service }: { service: Service }) {
+  const url = `${site.url}/services/${service.slug}`;
+  return (
+    <>
+      <Script
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "@id": `${url}#service`,
+          name: service.navLabel,
+          serviceType: service.seo.keyword,
+          description: service.seo.description,
+          url,
+          provider: { "@id": `${site.url}/#business` },
+          areaServed: { "@type": "City", name: "Mumbai" },
+        }}
+      />
+      <Script
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: site.url },
+            { "@type": "ListItem", position: 2, name: "Services", item: `${site.url}/services` },
+            { "@type": "ListItem", position: 3, name: service.navLabel, item: url },
+          ],
+        }}
+      />
+    </>
   );
 }
