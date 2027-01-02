@@ -534,7 +534,52 @@ export const services: Service[] = [
       "Interior fabric restoration",
     ],
     closing: "Look up again without wincing.",
+    sections: [
+      {
+        heading: "Roof lining, top fabric or headliner: the same job",
+        paragraphs: [
+          "Car owners call it many names: roof lining, roof liner, headliner, top fabric or ceiling cloth. It is the fabric-covered board above your head. When its glue gives up in Mumbai's heat and humidity, the fabric loosens, bubbles and finally sags onto your head.",
+          "Many people simply search for \"car ki chhat ka kapda\", \"gaadi ki chhat ka kapda latak gaya\", \"car ka upar ka kapda\" or \"car ceiling kapda repair\". In Hindi that is कार की छत का कपड़ा, or गाड़ी की छत का कपड़ा बदलना. Whatever you call it, if the cloth above your head is loose, bubbling or hanging down, this is the job we do.",
+          "Re-gluing the old fabric or pinning it up does not last. We take the roof board out, scrape off the perished foam, and fit fresh fabric with heat-resistant adhesive, so the finish is smooth and close to showroom condition again.",
+        ],
+      },
+      {
+        heading: "Roof lining for luxury and premium cars",
+        paragraphs: [
+          "Premium cars need extra care: grab handles, reading lights, sunroof frames, airbag pillars and roof sensors all have to come out and go back exactly as they were. We work on roof linings of Mercedes-Benz, BMW, Audi, Volkswagen, Skoda, Jaguar, Land Rover and Range Rover, MINI, Volvo, Lexus, Porsche, Toyota Land Cruiser and Jeep cars, as well as everyday hatchbacks, sedans and SUVs.",
+          "Sunroof and panoramic-roof cars are a common request, because the fabric around the opening is usually the first part to sag. We match the fabric colour and texture to the rest of the cabin.",
+        ],
+        bullets: [
+          { label: "Mercedes-Benz", text: "roof lining for sedans and SUVs such as the C-Class, E-Class, S-Class, GLA, GLC and GLE, including sunroof surrounds." },
+          { label: "BMW and Audi", text: "headliner replacement for models such as the 3, 5 and 7 Series, X1, X3 and X5, and Audi A4, A6, Q3, Q5 and Q7." },
+          { label: "Jeep Compass and SUVs", text: "sagging top fabric replacement for the Jeep Compass, Meridian and Wrangler, and similar SUVs." },
+          { label: "Jaguar, Land Rover and Volvo", text: "roof liner work for cars such as the Jaguar XE and XF, Range Rover Evoque, Discovery Sport and Volvo XC60." },
+          { label: "Skoda and Volkswagen", text: "roof lining for the Skoda Octavia, Superb, Kodiaq, Kushaq and Slavia, and Volkswagen cars such as the Passat, Tiguan, Virtus and Taigun." },
+          { label: "Toyota Land Cruiser and big SUVs", text: "large-roof headliner replacement for the Land Cruiser, Land Cruiser Prado, Fortuner and similar SUVs, where the wide fabric panel needs careful fitting." },
+        ],
+        links: [
+          { href: "/services/luxury-car-interiors", label: "Luxury and premium car interiors" },
+        ],
+      },
+      {
+        heading: "How long it takes and what it costs",
+        paragraphs: [
+          "A roof lining replacement usually takes about 2 days at our Worli workshop. Pickup and drop can be arranged.",
+          "The cost depends on the car, the roof size, whether it has a sunroof, and the fabric you choose. Send your car model and a photo of the roof on WhatsApp and we will reply with a quote.",
+        ],
+      },
+    ],
+    disclaimer:
+      "Yousha Premium Auto Interiors is an independent workshop. It is not an authorised dealer, service centre or affiliate of any vehicle manufacturer. Brand names are used only to describe the vehicles we work on.",
     faqQuestions: ["Do you work on luxury cars?"],
+    extraFaqs: [
+      { q: "Is top fabric replacement the same as roof lining repair?", a: "Yes. Top fabric, ceiling cloth, roof liner and headliner all mean the fabric on the inside of your car's roof. We replace it with new fabric and adhesive." },
+      { q: "Car ki chhat ka kapda latak gaya hai. Kya aap theek karte hain?", a: "Haan. Car ki chhat ka kapda (roof lining) hum naye kapde aur garmi sehne wale glue ke saath badalte hain, Worli workshop par. Roof ki photo WhatsApp par bhejiye, hum quote de denge." },
+      { q: "Do you do Mercedes-Benz roof lining in Mumbai?", a: "Yes. We replace sagging roof linings in Mercedes-Benz, BMW, Audi, Jaguar, Land Rover, Skoda, Toyota Land Cruiser and other premium cars, including cars with sunroofs, at our Worli workshop." },
+      { q: "Can you replace the sagging roof fabric in a Jeep Compass?", a: "Yes. Send a photo of the roof on WhatsApp and we will tell you what it needs and give you a quote." },
+      { q: "How long does roof lining replacement take?", a: "Usually about 2 days. Pickup and drop can be arranged." },
+      { q: "How much does car roof lining replacement cost?", a: "It depends on the car, roof size, sunroof and fabric. Send your car model and a roof photo on WhatsApp for a quote." },
+    ],
     waMessage: "Hi Yousha, my car's roof liner is sagging. Can you help?",
     seo: {
       title: "Car Roof Liner Repair & Replacement Mumbai | Yousha",
